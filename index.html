@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry service</title> 
+</head>
+<body>
+    
+<section id="section-one">
+            <navbar id="navbar">
+            <img id="logo" src="images_logo/logo 2.png">
+            <ul>
+                <li><a href="#" id="navbar-part">Home</a></li>
+                <li><a href="#our-service" id="navbar-part">Service</a></li>
+                <li><a href="#footer" id="navbar-part">About us</a></li>
+                <li><a href="#last1" id="navbar-part">Contact us</a></li>
+            </ul>
+            <button  id="btn-username" > <ion-icon class="person" name="person-circle-outline"></ion-icon> Username</button>
+             
+        </navbar>
+
+        <div id="second-part">
+            <div id="information">
+
+                <h1 id="black">Revitalize Your<br> Clothes with Expert</h1>
+                <h1 id="blue">Laundry Services!</h1>
+                <p id="para-1">
+                    From premium dry cleaning to swift wash and fold, we<br>
+                    deliver care and convenience. Schedule a pickup and <br>
+                    rediscover the freshness of your clothes today!
+                </p>
+                <a href="#section-second" id="btn-booking">Book a service today!</a>
+
+                
+            </div>
+
+
+            <div id="image">
+                <img src="images_logo/laundry img - Copy.webp">
+            </div>
+        </div>
+
+        <div id="acheivements">
+              <h1 id="heading-acheivements">Our Acheivements</h1>
+              <ul id="lists">
+                <li><h3 class="h3">12+</h3>Laundry Services</li>
+                <span class="line" style="border-left: 2px solid rgb(5, 52, 96); height: 100px; display: inline-block; margin: 0 10px;"></span>
+                <li><h3 class="h3">240+</h3>Happy Customers</li>
+                <span class="line" style="border-left: 2px solid rgb(5, 52, 96); height: 100px; display: inline-block; margin: 0 10px;"></span>
+                <li><h3 class="h3">2+ yrs</h3>Experience</li>
+                
+             </ul>
+        </div>
+
+</section>
+
+<section id="section-second">
+    <div id="our-service">
+        <h2 id="heading-2"> Our Services</h2>
+        <p id="para-service">
+            Click On The Add To Cart Button To Add The Services To Your Cart
+        </p>
+        <hr>
+        <div class="service-row">
+            <p class="service-name">🧺Dry Cleaning</p>
+            <p class="price"> <span class="dot">•</span>₹200</p>
+            <button class="add-btn"><ion-icon name="add-circle-outline" id="circleicon"></ion-icon>Add Item</button>
+        </div>
+
+        <div class="service-row">
+            <p class="service-name">👕 Wash & Fold</p>
+            <p class="price"> <span class="dot">•</span>₹100</p>
+            <button class="add-btn"><ion-icon name="add-circle-outline" id="circleicon"></ion-icon>Add Item</button>
+        </div>
+
+        <div class="service-row">
+            <p class="service-name">🔥 Ironing</p>
+            <p class="price"> <span class="dot">•</span>₹30</p>
+            <button class="add-btn"><ion-icon name="add-circle-outline" id="circleicon"></ion-icon>Add Item</button>
+        </div>
+
+        <div class="service-row">
+            <p class="service-name">🧼 Stain Removal</p>
+            <p class="price"> <span class="dot">•</span>₹500</p>
+            <button class="add-btn"><ion-icon name="add-circle-outline" id="circleicon"></ion-icon>Add Item</button>
+        </div>
+
+        <div class="service-row">
+            <p class="service-name">🥼 Leather & Suede Cleaning</p>
+            <p class="price"> <span class="dot">•</span>₹999</p>
+            <button class="add-btn"><ion-icon name="add-circle-outline" id="circleicon"></ion-icon>Add Item</button>
+        </div>
+
+        <div class="service-row">
+            <p class="service-name">👗Wedding Dress Cleaning</p>
+            <p class="price"> <span class="dot">•</span>₹2800</p>
+            <button class="add-btn"> <ion-icon name="add-circle-outline" id="circleicon"></ion-icon>Add Item</button>
+        </div>
+        <hr>
+        <a href="#" id="exclamation">🛈Add the items to the cart and book now</a>
+
+    </div>
+
+  
+
+    <div id="right-side">
+        <div id="added-items">
+            
+            <h2 id="heading-4">Added Items</h2>
+            <table>
+                <thead>
+                <hr>
+                <tr>
+                    <th>Sr.no</th>
+                    <th>Service Name</th>
+                    <th>Price</th>
+                </tr>
+                </thead>
+                <tbody id="cart-items">
+
+                </tbody>
+            </table>
+            <hr>
+                    <div id="empty-cart">
+                    <h1 id="empty-carth1">ⓘ</h1>
+                    <h3 id="empty-carth3">No Items Added</h3>
+                    <p id="empty-cartp">Add items to the cart from the services bar</p>
+                    </div>
+                  <h3 id="h3total" ><span id="total-amountheading">Total Amount</span>
+                     <span id="total-amount">₹0</span>
+                    </h3>
+             </div>
+
+        <div id="book-now">
+            <h2 id="heading5"> Book Now</h2>
+            <p  class="formnames">Full Name</p>
+            <input id="full-name" type="text" placeholder="Full Name">
+            <p  class="formnames">Email ID</p>
+            <input id="email-id" type="email" placeholder="Email">
+            <p class="formnames">Phone No.</p>
+            <input id="phone-no" type="Tel" placeholder="Phone no.">
+            <button id="book-now-btn">Book Now</button>
+            <p id="error-message"></p>
+        <p id="message"></p>
+        </div>
+        
+    </div>
+        
+
+</section>
+
+<footer id="footer">
+    <div id="part-1footer">
+        <div id="service-class">
+            <img id="images-footer" src="images_logo/img1.png">
+            <h2 id="heading-footer">Premium Services</h2>
+            <p id="para-footer">Elevate your wardrobe with our <br>
+             metculous dry cleaning,
+             ensuring <br>garments look <br>and feel as good as new</p>
+        </div>
+        <div id="service-class">
+            <img id="images-footer" src="images_logo/img2.png">
+            <h2 id="heading-footer">Quick Support</h2>
+            <p id="para-footer">We're committed to providing <br>
+            prompt solutions to ensure<br> your
+            experience <br>is smooth ahe worry-free.</p>
+        </div>
+
+        <div id="service-class">
+            <img id="images-footer" src="images_logo/img3.png">
+            <h2 id="heading-footer">Hassle Free Delivery </h2>
+            <p id="para-footer">Enjoy seamless service with our <br>
+                convenient pickup and delivery<br>
+               options,tailored to your <br>schedule.</p>
+        </div>
+
+        <div id="service-class">
+            <img id="images-footer" src="images_logo/img4.png">
+            <h2 id="heading-footer">Affordable Prices</h2>
+            <p id="para-footer">Experience excetional care<br> without breaking the bank-our <br>
+                affordable prices make laundry
+                <br> day strees-free.</p>
+        </div>
+
+    </div>
+
+    <div id="part-2footer">
+        <div>
+          <div id="subscriber">
+            <h1 id="heading-footer1">subscribe to our <br>newsletter.</h1>
+
+            <div id="footerpart2">
+                <input id="text1" type="text" placeholder="Full name">
+                <input id="text2" type="email" placeholder="ex.@gmail.com">
+                <button id="subscibe-button">Subscribe</button>
+            </div>
+
+           </div>
+          </div>
+     </div>
+    </div>
+    
+
+        <div id="footerpart3">
+            <div id="last">
+                <div id="last1">
+                    <img id="footerpart3-logo" src="images_logo/logo 2.png">
+                    <h2 id="footerpart3heading">About Us</h2>
+                    <p id="footerpart3para">Your clothes are handled<br> with care by our experts.</p>
+                </div>
+                <div id="last1">
+                    <h2 id="footerpart3heading2" >Important Links</h2>
+                    <a href="#about">About us</a><br>
+                    <a href="#privacy">Privacy Policy</a><br>
+                    <a href="#contact">Contact us</a><br>
+                    <a href="#terms">Terms of Service</a><br>
+                    <a href="#refund">Refund Policy</a>
+                </div>
+                <div id="last1">
+                    <h2 id="footerpart3heading2">Contact</h2>
+                    <a id="footerpart3para" href="#mail">mail@site.com</a><br>
+                    <a id="footerpart3para" href="#tel">+91 9123456780</a>
+                </div>
+                <div id="last1">
+                    <h2 id="footerpart3heading2">Follow Us</h2>
+                    <ion-icon id="logosfooter" name="logo-facebook"></ion-icon>
+                    <ion-icon id="logosfooter" name="logo-instagram"></ion-icon>
+                    <ion-icon id="logosfooter" name="logo-youtube"></ion-icon>
+                    <ion-icon id="logosfooter" name="logo-whatsapp"></ion-icon>
+                </div>
+            </div>
+</footer>
+
+
+
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
